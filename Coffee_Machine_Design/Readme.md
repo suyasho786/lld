@@ -17,7 +17,5 @@ The goal is to demonstrate object-oriented design, modularity, and extensibility
 - Simple command-line interface for user interaction
 - Extensible design with clear separation of concerns
 
----
 
-## Project Structure
 
